@@ -100,20 +100,24 @@ Load `references/modes/<mode>.md`.
 | Mode | Triggers on |
 |---|---|
 | `dashboard` | dashboard, snapshot, overview, at a glance, "the numbers", how did X do |
-| `financials` | financials, results, P&L, detailed numbers, line items, breakdown |
+| `financials` | financials, results, P&L, detailed numbers, line items, breakdown, "Cash Flow & Ratios", cash flow, working capital |
 | `charts` | chart, graph, plot, visualise, trend, show me visually |
 | `business-profile` | business model, how do they make money, products, distribution, tell me about, management, governance |
 | `segments` | segments, product mix, revenue split, by geography, business lines |
 | `valuation` | valuation, multiples, P/E, P/B, EV/EBITDA, expensive, cheap, what's it worth |
 | `swot` | SWOT, strengths and weaknesses, pros and cons, bull and bear case |
 | `moats` | moat, competitive advantage, USP, why is it hard to compete with, durability |
-| `risks-outlook` | risks, outlook, guidance, what could go wrong, headwinds |
+| `risks-outlook` | risks, outlook, guidance, what could go wrong, headwinds, "Triggers & Cycle", what to watch next |
 | `analyst-ratings` | analyst views, brokerage, target price, ratings, what do analysts say |
 | `verdict` | which is better, who wins, verdict, scorecard, ranking, best in sector |
 | `cb-rating` | CB score, CB rating, ranker, rank these companies |
 | `school` | what is <metric>, explain, teach me, I'm new to this, how do I read this |
 | `quarterly-report` | full report, complete dashboard, everything on Q<n>, the whole picture |
 | `event-impact` | a tariff/duty/circular/policy change, demerger, merger, buyback, stake sale — and its effect on named companies |
+
+**Published reports name their tabs differently from these modes.** A request for one tab by name —
+"Cash Flow & Ratios for X" — means that section alone: load the mode it maps to and build or answer only
+that part, not the whole mode and not a full report.
 
 **Several modes at once** is normal — "compare X and Y with charts and a verdict" loads three. When the
 request is broadly "everything", use `quarterly-report`, which composes the rest.

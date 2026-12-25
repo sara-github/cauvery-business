@@ -41,6 +41,31 @@ rows and misread for the other half.
 4. Optionally a multi-year trend table (prior years plus CAGR) where the data can be sourced. Skip it
    rather than reconstructing history you can't verify.
 
+## The cash flow & ratios section
+
+Answers one question: **is the reported profit turning into cash?** Build it when asked for by name — on
+its own, without the results tables — or when the sector file calls for a cash or working-capital table.
+
+1. **Cash flow table** — operating cash flow, capex, free cash flow, and PAT alongside for comparison,
+   over as many periods as can be sourced. State the free cash flow definition used; companies differ on
+   whether lease payments and interest are deducted.
+2. **Cash conversion** — operating cash flow ÷ PAT, computed from the rows above. Where PAT is negative
+   the ratio is meaningless: write "n/a" and let the two raw figures speak.
+3. **Working-capital days** — receivable, inventory and payable days, and the net cycle. State whether
+   each is on revenue or cost of goods, and on closing or average balances; peers are comparable only on
+   the same basis.
+4. **Ratios** — returns and leverage, taken from the sector file's metric list.
+5. **One line on the cause** wherever profit and cash diverge — receivables, inventory, capex or a
+   one-off — if the filing shows it. If it does not, say the cause is not disclosed.
+
+**Match the periods.** Many companies publish cash flow only half-yearly or annually. Never set a
+half-year cash figure against a single quarter's profit, and never derive a missing quarter by dividing;
+label the period on every column.
+
+**Not every sector has a meaningful version of this.** For lenders and insurers, operating cash flow
+moves with deposits, loans and premiums rather than with earnings quality. Say so, and use the capital
+and funding measures in the sector file instead.
+
 ## Scope behaviour
 
 **Single company** — one table for the period plus, where sourceable, its own multi-year trend.
