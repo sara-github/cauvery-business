@@ -20,6 +20,7 @@ how fast it turns into revenue, and at what margin. Nearly every metric here ser
 | **Cables & Wires** | Wires, cables, and increasingly FMEG products | Polycab, Bajel, Sterlite Technologies |
 | **Power T&D Equipment** | Transformers, switchgear, grid equipment — sells *to* the power sector, not part of it | Hitachi Energy India, ABB India, Siemens Energy India, Voltamp, CG Power |
 | **Industrial Equipment** | Pumps, cryogenic and process equipment, specialised engineering | MTAR Technologies, INOX India, Shakti Pumps, Shaily Engineering, VA Tech Wabag (water), Aeroflex Industries |
+| **Aerospace & precision engineering components** | Machined and cast parts for aero-engines, airframes and defence platforms — grouped by the part made (engine blades, titanium castings, wing & body structures, engine tools) rather than by end-use. Multi-year supplier qualification, high order book visibility, import-substitution tailwind | Azad Engineering, Dynamatic Technologies, PTC Industries, Unimech Aerospace, Aequs, Sigma Advanced Systems, Omnitech Engineering, Sansera Engineering, MTAR Technologies |
 
 **Boundary note**: companies that *make equipment for* the power sector belong here; companies that
 *generate or sell* power belong in `power-energy.md`. A transformer maker is an order-book business with

@@ -13,13 +13,13 @@ sector file was written belongs in an analysis too — the skill sources the con
 live rather than reading it from here. A name's absence is not a statement that the company
 is out of scope.
 
-**18 sectors · 294 classified reports in the published collection.**
+**18 sectors · 295 classified reports in the published collection.**
 
 | Sector | Categories | Reports |
 |---|---:|---:|
 | [`auto`](#auto) | 6 | 24 |
 | [`banking`](#banking) | 3 | 26 |
-| [`capital-goods`](#capital-goods) | 8 | 38 |
+| [`capital-goods`](#capital-goods) | 9 | 39 |
 | [`capital-markets`](#capital-markets) | 7 | 17 |
 | [`cement`](#cement) | 2 | 4 |
 | [`chemicals`](#chemicals) | 6 | 8 |
@@ -63,7 +63,7 @@ is out of scope.
 
 ## capital-goods
 
-*38 reports in the collection.*
+*39 reports in the collection.*
 
 | Category | Companies |
 |---|---|
@@ -75,6 +75,7 @@ is out of scope.
 | **Cables & Wires** | Polycab, Bajel, Sterlite Technologies |
 | **Power T&D Equipment** | Hitachi Energy India, ABB India, Siemens Energy India, Voltamp, CG Power |
 | **Industrial Equipment** | MTAR Technologies, INOX India, Shakti Pumps, Shaily Engineering, VA Tech Wabag (water), Aeroflex Industries |
+| **Aerospace & precision engineering components** | Azad Engineering, Dynamatic Technologies, PTC Industries, Unimech Aerospace, Aequs, Sigma Advanced Systems, Omnitech Engineering, Sansera Engineering, MTAR Technologies |
 
 ## capital-markets
 
